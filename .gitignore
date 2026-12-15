@@ -1,0 +1,5 @@
+/egrid_data/*.tif
+/egrid_data/*.zip
+/egrid_data/*.part
+.ipynb_checkpoints/
+__pycache__/

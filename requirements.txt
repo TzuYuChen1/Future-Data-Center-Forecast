@@ -1,0 +1,5 @@
+geopandas
+openpyxl
+pandas
+rasterio
+requests
