@@ -28,4 +28,10 @@ The team delivered candidate-site scores and a repeatable workflow. The rankings
 
 ## Repository Scope
 
-This repository contains an anonymized project overview only. Source code, datasets, site-level scores, and client deliverables are not included.
+This repository contains an anonymized overview and one standalone feature-engineering example. It does not include the full site-selection model, site-level scores, or client deliverables.
+
+### Public-data example: eGRID emissions intensity
+
+The [example notebook](egrid_emissions_example.ipynb) joins EPA subregion boundaries with 2023 CO₂ emissions rates and converts them to a GeoTIFF. Install the packages in [requirements.txt](requirements.txt) in your Jupyter environment, then run the notebook from the repository root.
+
+The [original EPA workbook](egrid_data/egrid2023_data.xlsx) is included. The larger [EPA subregion shapefile](https://www.epa.gov/egrid/egrid-mapping-files) is downloaded by the notebook if needed. The EPA describes [eGRID data as public domain](https://www.epa.gov/egrid/frequent-questions-about-egrid). No generated raster is committed.
